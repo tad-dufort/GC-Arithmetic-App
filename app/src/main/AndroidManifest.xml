@@ -23,6 +23,18 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".QuizActivity"
+            android:exported="false"
+            android:label="@string/title_activity_quiz"
+            android:theme="@style/Theme.ArithmeticApp"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ScoreActivity"
+            android:exported="false"
+            android:label="@string/title_activity_score"
+            android:theme="@style/Theme.ArithmeticApp"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>

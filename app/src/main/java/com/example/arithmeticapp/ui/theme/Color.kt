@@ -1,4 +1,4 @@
-package com.example.arithmeticapp.ui.theme // change to your package
+package com.example.arithmeticapp.ui.theme
 
 import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.darkColorScheme
@@ -84,3 +84,9 @@ val DarkLilacColors: ColorScheme = darkColorScheme(
     errorContainer = Color(0xFF93000A),
     onErrorContainer = Color(0xFFFFDAD6),
 )
+
+// ---------- Feedback colours (correct / incorrect) ----------
+val CorrectLight = Color(0xFF2E7D52)
+val CorrectDark = Color(0xFF7FD9A4)
+val IncorrectLight = Color(0xFFBA1A1A)
+val IncorrectDark = Color(0xFFFFB4AB)

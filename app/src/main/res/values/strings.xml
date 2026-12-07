@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">Arithmetic App</string>
+    <string name="title_activity_quiz">QuizActivity</string>
+    <string name="title_activity_score">ScoreActivity</string>
 </resources>
