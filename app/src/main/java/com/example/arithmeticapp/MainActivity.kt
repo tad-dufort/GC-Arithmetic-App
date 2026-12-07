@@ -66,9 +66,7 @@ enum class Level(val label: String, val timeLimitSeconds: Int?) {
     LV3("Lv3", 10);
 
     companion object {
-        val Default = LV2
-
-        /** Safe lookup, falls back to [Default] if the name is missing or unknown. */
+        val Default = LV1
         fun fromName(name: String?): Level =
             entries.firstOrNull { it.name == name } ?: Default
     }
@@ -80,7 +78,6 @@ fun MainScreen(
     onStart: (level: Level) -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    // Defaults to Lv2 like the wireframe. Survives rotation.
     var selectedLevel by rememberSaveable { mutableStateOf(Level.Default) }
 
     Column(
